@@ -18,9 +18,8 @@ build:
 requirements:
   host:
     - python {{ python_min }}
-    - setuptools >=61.0.0
-    - setuptools-scm >=6.2
-    - importlib-metadata >=4.2.0
+    - hatchling >=1.29.0
+    - hatch-vcs >=0.5.0
     - pip
   run:
     - typing_extensions >=4.5.0
